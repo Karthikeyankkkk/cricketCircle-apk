@@ -1,0 +1,12 @@
+{
+  "appId": "com.cricketcircle.app",
+  "appName": "CricketCircle",
+  "webDir": "www",
+  "server": {
+    "url": "https://cricketcircle-q3p4.onrender.com",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#102b25"
+  }
+}
